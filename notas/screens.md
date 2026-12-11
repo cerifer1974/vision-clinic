@@ -1,0 +1,18 @@
+# Screens
+- #inicio (hero) → src/App.tsx → editorial headline, clinic pitch, WhatsApp and call buttons, inline proof numbers, arch hero photo with doctor badge, trust strip with Google rating plus insurance and hours
+- Barra de atendimento → src/App.tsx → trust strip under hero with Google rating, insurance names, hours
+- #clinica → src/App.tsx → doctor bio, history numbers, photo with offset frame and since-2000 badge
+- #exames → src/App.tsx → exact exam list from current site in two-column index plus WhatsApp help footer
+- #cirurgias → src/App.tsx → eye surgery rows from current site, each opening WhatsApp with a ready message about that surgery via waSobre
+- #convenios → src/App.tsx → insurance chips in text only plus partnerships card with confirm-my-insurance WhatsApp action, no logos
+- Estrutura → src/App.tsx → asymmetric collage with real facade photo from anexos plus three illustrative structure photos
+- #avaliacoes → src/App.tsx → featured patient quote plus second quote card, sticky 4.9 Google rating card, link to Google profile
+- Instagram → src/App.tsx → handle link and follow call to action
+- #localizacao + contato → src/App.tsx → address, embedded map, directions and WhatsApp buttons, navy contact card with channels
+- Rodape → src/App.tsx → summary, hours, social and current-site links
+- WhatsApp flutuante → src/App.tsx → fixed button opening ready-message chat
+- Person asked in refinement to keep premium look and structure unchanged while organizing provisional data and photo slots.
+- Hero H1 names Pouso Alegre; hero and about numbers come from INDICADORES in src/lib/conteudo.ts.
+- All section images render from FOTOS slots in src/lib/conteudo.ts and carry data-foto-slot for future official replacement; visual layout unchanged.
+- NAV includes Convênios anchor between Cirurgias and Avaliações.
+- Files: src/App.tsx reads CONTATO, WA_GERAL, waSobre, INDICADORES, FOTOS, CONVENIOS, AVALIACAO_GOOGLE, PROFISSIONAL from src/lib/conteudo.ts.

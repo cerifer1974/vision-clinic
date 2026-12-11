@@ -1,0 +1,12 @@
+# Data
+- No database collections: dados.json has login false and empty colecoes
+- No login and no stored records; all institutional content is static in src/lib/conteudo.ts and rendered by src/App.tsx
+- Contact form is WhatsApp deep link only, no backend write
+- Theme preference via src/lib/theme.ts getTheme and setTheme, persisted per device
+- External links live in CONTATO in src/lib/conteudo.ts: WhatsApp, Google Maps profile, Instagram, current site, map embed query
+- Real facade photo at public/anexos/fachada-clinica.jpg used in structure collage
+- Remaining illustrative images in public/img: hero-consultorio, recepcao, equipamentos, fachada, dr-antonio; logo in public/anexos/image.png
+- SEO files: index.html head with local title, description, OG locale, hero preload, geo metas, and MedicalClinic JSON-LD; public/sitemap.xml and public/robots.txt reference the current site domain
+- Photo slots in FOTOS record slot key, src, alt, dimensions, and real versus ilustrativa status for future official replacement
+- Performance: hero image loads first with high priority, other images lazy with async decoding and fixed dimensions to avoid layout shift.
+- Notes (not asked by the person): sitemap and robots use the current site domain because the new home has no published address yet.

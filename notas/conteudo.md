@@ -1,0 +1,13 @@
+# Conteudo real
+- Use only texts, services, hours, and contacts available on the current site, Instagram, and Google; do not invent new specialties.
+- Exam and surgery lists must match the current clinic site exactly.
+- History numbers shown in hero and about come from the current site: years in city, consultations, patients, surgeries.
+- Insurance names shown are only the ones from the current site.
+- Doctor credentials line shows name, CRM, and RQE as published.
+- Person asked to use the attached real facade photo as the clinic facade.
+- Person asked in refinement to mark 140 mil consultas, 36 mil pacientes, and 8.500 cirurgias as provisional indicators subject to owner confirmation; INDICADORES in src/lib/conteudo.ts carries confirmar true and a confirmation note shown under the numbers.
+- Person asked in refinement to prepare photo spaces for facade, reception, offices, equipment, and professional portrait while keeping current images; FOTOS in src/lib/conteudo.ts models each slot with real versus ilustrativa status and the page labels official photos as pending.
+- Person asked in refinement to show Unimed, Serpram, Particular plus Hospital Day Nascimento and Eye Clinic de São Paulo as text only, without inventing logos, marked subject to confirmation in CONVENIOS.
+- Person asked in refinement to keep the Google section but leave rating, review count, and quote content ready for verified update; AVALIACAO_GOOGLE carries confirmar true and a verification note shown under the rating card.
+- Person asked in refinement to organize professional fields for full name, CRM, RQE, specialty, and technical director without inventing data; PROFISSIONAL in src/lib/conteudo.ts holds only published values with confirmar true.
+- Notes (not asked by the person): remaining photos are illustrative placeholders and the page labels them for replacement with real clinic photos.
